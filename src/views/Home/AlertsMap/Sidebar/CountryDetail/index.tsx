@@ -45,12 +45,6 @@ query CountryDetail($countryId: ID!) {
             iso3
             ifrcGoId
             alertCount
-            admin1s {
-                id
-                countryId
-                filteredAlertCount
-                name
-            }
         }
     }
 }
